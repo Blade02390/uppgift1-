@@ -1,0 +1,48 @@
+html {
+    background-color: lightslategray;
+}
+
+body {
+    margin: auto;
+    max-width: 700px;
+    height: 600px;
+    background-color: Azure ;
+    font-family: sans-serif;
+   
+}
+h1 {
+    color: purple;
+    text-align: center;
+}
+div{
+   border-width: 1px;
+   border-radius: 5px;
+   border-style: solid;
+   border-color: purple;
+   color: darkred;
+   
+
+}
+.two{
+    font-size: larger;
+    
+}
+
+.three{
+    text-size-adjust: smaller;
+}
+#bob{
+    
+    color: darkgreen    ;
+}
+#bob a {
+    text-decoration: line-through;
+
+}
+
+
+#bob .two a{
+    text-decoration: underline overline ;
+    color: orange;
+    
+}
